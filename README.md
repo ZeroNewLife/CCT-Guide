@@ -18,15 +18,15 @@ Example `config.json` file:
 ```json
 {
   "BnMToken": {
-    "name": "BnM KH",
-    "symbol": "BnMkh",
+    "name": "ZERO",
+    "symbol": "ZERO",
     "decimals": 18,
     "maxSupply": 0,
     "withGetCCIPAdmin": false,
     "ccipAdminAddress": "0x0000000000000000000000000000000000000000"
   },
   "tokenAmountToMint": 1000000000000000000000,
-  "tokenAmountToTransfer": 10000,
+  "tokenAmountToTransfer": 1000000,
   "feeType": "link",
   "remoteChains": {
     "11155111": 421614,
@@ -83,7 +83,7 @@ source .env
 On Sepolia:
 
 ```bash
-forge script script/DeployToken.s.sol --rpc-url $SEPOLIA_RPC_URL --account <your-keystore-name> --broadcast --sender <your-address>
+forge script script/DeployToken.s.sol --rpc-url $SEPOLIA_RPC_URL --account <zero-wallet> --broadcast --sender <0xD843CBe0bdeE3E884Fd32cE4942219830D5944DA>
 ```
 
 On Arbirtrum Sepolia:

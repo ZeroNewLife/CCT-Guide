@@ -1,14 +1,14 @@
 {
   "BnMToken": {
-    "name": "BnM KH",
-    "symbol": "BnMkh",
+    "name": "ZEROWEB3",
+    "symbol": "ZW",
     "decimals": 18,
     "maxSupply": 0,
     "withGetCCIPAdmin": false,
     "ccipAdminAddress": "0x0000000000000000000000000000000000000000"
   },
   "tokenAmountToMint": 1000000000000000000000,
-  "tokenAmountToTransfer": 10000,
+  "tokenAmountToTransfer": 1000000,
   "feeType": "link",
   "remoteChains": {
     "11155111": 421614,
